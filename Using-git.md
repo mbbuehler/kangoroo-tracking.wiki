@@ -8,4 +8,4 @@
 5. upload changes to online repo: git push origin <branch>
 
 ## Fetch code from online repo
-git pull origin <branch>
+git pull origin \<branch\>
